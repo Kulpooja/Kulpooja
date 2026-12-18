@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on ...PM Roles, business, product led growth.
 - 📫 How to reach me poojakulkarni08@outlook.com
 - 😄 Pronouns: ...Pooja
-- ⚡ Fun fact: ...I enjoy food, Jazz, reading & painting
+- ⚡ Fun fact: ...I enjoy food, Jazz, reading & painting.
 
 <!---
 Kulpooja/Kulpooja is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
