@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @pooja kulkarni
+- 👋 Hi, I’m @Pooja Kulkarni
 - 👀 I’m interested in ...Product Design, Design Systems, Music, Paintings, Food, COFFEE
-- 🌱 I’m currently learning ... Agentic AI
-- 💞️ I’m looking to collaborate on ...lead role in product design, user research, design audit, and design systems.
+- 🌱 I’m currently learning ... Agentic AI, AIPM, Vibe Coding.
+- 💞️ I’m looking to collaborate on ...PM Roles, business, product led growth.
 - 📫 How to reach me poojakulkarni08@outlook.com
 - 😄 Pronouns: ...Pooja
-- ⚡ Fun fact: ...I enjoy food
+- ⚡ Fun fact: ...I enjoy food, Jazz, reading & painting
 
 <!---
 Kulpooja/Kulpooja is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
