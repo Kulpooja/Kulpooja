@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Pooja Kulkarni
+- 👋 Hi, I’m @Pooja Anant Kulkarni
 - 👀 I’m interested in ...Product Design, Design Systems, Music, Paintings, Food, COFFEE
 - 🌱 I’m currently learning ... Agentic AI, AIPM, Vibe Coding.
 - 💞️ I’m looking to collaborate on ...PM Roles, business, product led growth.
